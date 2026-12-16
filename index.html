@@ -521,4 +521,834 @@ const app = (function(){
     { id: 'p16', name: 'Agus', photo: 'agus.jpg', goals: 5, goals2026: 5, assists: 1, assists2026: 1, wins: 5, draws: 0, losses: 2, losses11: 0, wins2026: 5, draws2026: 0, losses2026: 2 },
     { id: 'p17', name: 'Gol en contra', photo: 'image_1ccf02.jpg', goals: 21, goals2026: 4, assists: 0, assists2026: 0, wins: 0, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 0, losses2026: 0 },
     { id: 'p18', name: 'Franko', photo: 'franko.jpg', goals: 4, goals2026: 4, assists: 3, assists2026: 3, wins: 1, draws: 0, losses: 0, losses11: 0, wins2026: 1, draws2026: 0, losses2026: 0 },
-    { id: 'p19', name: 'Chris', photo: 'chris.jpg', goals: 10, goals2026: 4, assists: 8, assists2026: 3, wins: 11, draws: 3, losses:
+    { id: 'p19', name: 'Chris', photo: 'chris.jpg', goals: 10, goals2026: 4, assists: 8, assists2026: 3, wins: 11, draws: 3, losses: 10, losses11: 2, wins2026: 7, draws2026: 2, losses2026: 6 },
+    { id: 'p20', name: 'Nico', photo: 'nico.jpg', goals: 4, goals2026: 4, assists: 4, assists2026: 4, wins: 1, draws: 0, losses: 2, losses11: 0, wins2026: 1, draws2026: 0, losses2026: 1 },
+    { id: 'p21', name: 'Mago', photo: 'mago.jpg', goals: 7, goals2026: 4, assists: 2, assists2026: 1, wins: 1, draws: 0, losses: 0, losses11: 0, wins2026: 1, draws2026: 0, losses2026: 0 },
+    { id: 'p22', name: 'Mati Vila', photo: 'mati-vila.jpg', goals: 31, goals2026: 4, assists: 32, assists2026: 7, wins: 24, draws: 4, losses: 8, losses11: 5, wins2026: 11, draws2026: 2, losses2026: 4 },
+    { id: 'p23', name: 'Pipi', photo: 'pipi.jpg', goals: 3, goals2026: 3, assists: 1, assists2026: 1, wins: 0, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 0, losses2026: 0 },
+    { id: 'p24', name: 'Nahuel', photo: 'nahuel.jpg', goals: 3, goals2026: 2, assists: 2, assists2026: 1, wins: 0, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 0, losses2026: 0 },
+    { id: 'p25', name: 'Aquiles', photo: 'aquiles.jpg', goals: 2, goals2026: 2, assists: 0, assists2026: 0, wins: 13, draws: 2, losses: 6, losses11: 4, wins2026: 11, draws2026: 2, losses2026: 5 },
+    { id: 'p26', name: 'Camilo', photo: 'camilo.jpg', goals: 2, goals2026: 2, assists: 4, assists2026: 4, wins: 0, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 0, losses2026: 0 },
+    { id: 'p27', name: 'Lauti', photo: 'lauti.jpg', goals: 2, goals2026: 1, assists: 4, assists2026: 4, wins: 4, draws: 2, losses: 4, losses11: 2, wins2026: 4, draws2026: 2, losses2026: 3 },
+    { id: 'p28', name: 'Nico grido', photo: 'nico-grido.jpg', goals: 1, goals2026: 1, assists: 2, assists2026: 2, wins: 0, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 0, losses2026: 0 },
+    { id: 'p29', name: 'Rama', photo: 'rama.jpg', goals: 26, goals2026: 0, assists: 23, assists2026: 0, wins: 13, draws: 2, losses: 4, losses11: 1, wins2026: 0, draws2026: 0, losses2026: 0 },
+    { id: 'p30', name: 'Andres', photo: 'andres.jpg', goals: 6, goals2026: 0, assists: 1, assists2026: 0, wins: 1, draws: 1, losses: 2, losses11: 1, wins2026: 0, draws2026: 0, losses2026: 0 },
+    { id: 'p31', name: 'Bruno', photo: 'bruno.jpg', goals: 1, goals2026: 0, assists: 0, assists2026: 0, wins: 0, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 0, losses2026: 0 },
+    { id: 'p32', name: 'Ale', photo: 'ale.jpg', goals: 0, goals2026: 0, assists: 1, assists2026: 1, wins: 2, draws: 0, losses: 1, losses11: 1, wins2026: 0, draws2026: 0, losses2026: 1 },
+    { id: 'p33', name: 'Juli gil', photo: 'juli-gil.jpg', goals: 0, goals2026: 0, assists: 1, assists2026: 1, wins: 0, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 0, losses2026: 0 },
+    { id: 'p34', name: 'Picchi', photo: 'picchi.jpg', goals: 0, goals2026: 0, assists: 0, assists2026: 0, wins: 1, draws: 1, losses: 3, losses11: 0, wins2026: 1, draws2026: 1, losses2026: 3 },
+    { id: 'p35', name: 'Jorgito', photo: 'jorgito.jpg', goals: 0, goals2026: 0, assists: 0, assists2026: 0, wins: 1, draws: 0, losses: 0, losses11: 0, wins2026: 1, draws2026: 0, losses2026: 0 },
+    { id: 'p36', name: 'Hofler', photo: 'hofler.jpg', goals: 0, goals2026: 0, assists: 0, assists2026: 0, wins: 1, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 0, losses2026: 0 },
+    { id: 'p37', name: 'Pola', photo: 'pola.jpg', goals: 0, goals2026: 0, assists: 0, assists2026: 0, wins: 1, draws: 0, losses: 2, losses11: 0, wins2026: 0, draws2026: 0, losses2026: 1 },
+    { id: 'p38', name: 'SDB', photo: 'sdb.jpg', goals: 0, goals2026: 0, assists: 0, assists2026: 0, wins: 1, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 0, losses2026: 0 },
+    { id: 'p39', name: 'Tobi', photo: 'tobi.jpg', goals: 0, goals2026: 0, assists: 0, assists2026: 0, wins: 0, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 1, losses2026: 1 },
+    { id: 'p40', name: 'Mateo costa', photo: 'mateo-costa.jpg', goals: 0, goals2026: 0, assists: 0, assists2026: 0, wins: 0, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 1, losses2026: 0 },
+    { id: 'p41', name: 'Sexito', photo: 'sexito.jpg', goals: 0, goals2026: 0, assists: 0, assists2026: 0, wins: 0, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 1, losses2026: 0 }
+  ];
+
+  // Todos los jugadores reales (para tablas de récords)
+  let allRealPlayers = [...playersData]
+      .filter(p => p.name !== 'Gol en contra')
+      .sort((a,b) => a.name.localeCompare(b.name));
+
+  // Lista filtrada para Figuritas, Pizarrón Táctico y Sorteo de Equipos
+  const excludedFromInteractive = [
+    'sexito', 'sdb', 'franko', 'camilo', 'nico grido', 
+    'juli gil', 'pipi', 'nahuel', 'mateo costa', 'bruno', 'tobi',
+    'gol en contra'
+  ];
+
+  let activeRoster = [...playersData]
+      .filter(p => !excludedFromInteractive.includes(p.name.toLowerCase()))
+      .sort((a,b) => a.name.localeCompare(b.name));
+
+  // ---------- Podio Inicio ----------
+  function renderHomeLeaders(){
+    const topGoal = [...allRealPlayers].sort((a,b) => b.goals2026 - a.goals2026)[0];
+    const topAssist = [...allRealPlayers].sort((a,b) => b.assists2026 - a.assists2026)[0];
+    const topWin = [...allRealPlayers].sort((a,b) => b.wins2026 - a.wins2026)[0];
+
+    const items = [
+      { tag: 'Goleador 2026', p: topGoal, val: `${topGoal.goals2026} Goles` },
+      { tag: 'Asistidor 2026', p: topAssist, val: `${topAssist.assists2026} Asist.` },
+      { tag: 'Más Ganador', p: topWin, val: `${topWin.wins2026} Victorias` }
+    ];
+
+    document.getElementById('leadersStrip').innerHTML = items.map(item => `
+      <div class="leader-card">
+        <div class="leader-tag">${item.tag}</div>
+        <img src="${item.p.photo}" onerror="this.src='image_1ccf02.jpg'" alt="${item.p.name}">
+        <div class="leader-player">${item.p.name}</div>
+        <div class="leader-val">${item.val}</div>
+      </div>
+    `).join('');
+  }
+  renderHomeLeaders();
+
+  // ---------- Matches Data (Historial) ----------
+  const matchesData = [
+    {
+      date: '7/9',
+      team1: {
+        name: 'Rayo', score: 10,
+        players: [
+          { name: 'Manu', goals: 3, photo: 'manu.jpg' },
+          { name: 'Agus', goals: 2, photo: 'agus.jpg' },
+          { name: 'Mati vildosa', goals: 2, photo: 'mati-vildosa.jpg' },
+          { name: 'Agusan', goals: 2, photo: 'agusan.jpg' },
+          { name: 'Delirio', goals: 1, photo: 'delirio.jpg' },
+          { name: 'Mateo', goals: 0, photo: 'mateo.jpg' }
+        ]
+      },
+      team2: {
+        name: 'McQueen', score: 7,
+        players: [
+          { name: 'Facu', goals: 0, photo: 'facu.jpg' },
+          { name: 'Prepu', goals: 5, photo: 'prepu.jpg' },
+          { name: 'Facu 2', goals: 0, photo: 'image_1ccf02.jpg' },
+          { name: 'Aquiles', goals: 0, photo: 'aquiles.jpg' },
+          { name: 'Nahuel', goals: 2, photo: 'nahuel.jpg' },
+          { name: 'Nacho', goals: 0, photo: 'nacho.jpg' }
+        ]
+      }
+    },
+    {
+      date: '2/8',
+      team1: {
+        name: 'Camarones', score: 5,
+        players: [
+          { name: 'Facu', goals: 0, photo: 'facu.jpg' },
+          { name: 'Chris', goals: 2, photo: 'chris.jpg' },
+          { name: 'Mati vildosa', goals: 1, photo: 'mati-vildosa.jpg' },
+          { name: 'Manu', goals: 1, photo: 'manu.jpg' },
+          { name: 'Delirio', goals: 1, photo: 'delirio.jpg' },
+          { name: 'Nacho', goals: 0, photo: 'nacho.jpg' },
+          { name: 'Maxi', goals: 0, photo: 'maxi.jpg' }
+        ]
+      },
+      team2: {
+        name: 'Elefantes', score: 5,
+        players: [
+          { name: 'Fede', goals: 0, photo: 'fede.jpg' },
+          { name: 'Prepu', goals: 3, photo: 'prepu.jpg' },
+          { name: 'Lauti', goals: 0, photo: 'lauti.jpg' },
+          { name: 'Aquiles', goals: 0, photo: 'aquiles.jpg' },
+          { name: 'Tobi', goals: 0, photo: 'image_1ccf02.jpg' },
+          { name: 'Cuchu', goals: 1, photo: 'cuchu.jpg' },
+          { name: 'Agusan', goals: 1, photo: 'agusan.jpg' }
+        ]
+      }
+    },
+    {
+      date: '26/7',
+      team1: {
+        name: 'Camarones', score: 8,
+        players: [
+          { name: 'Facu', goals: 1, photo: 'facu.jpg' },
+          { name: 'Chris', goals: 0, photo: 'chris.jpg' },
+          { name: 'Mati vila', goals: 0, photo: 'mati-vila.jpg' },
+          { name: 'Manu', goals: 5, photo: 'manu.jpg' },
+          { name: 'Delirio', goals: 0, photo: 'delirio.jpg' },
+          { name: 'Nacho', goals: 1, photo: 'nacho.jpg' },
+          { name: 'Angel', goals: 1, photo: 'angel.jpg' },
+          { name: 'Mati vildosa', goals: 0, photo: 'mati-vildosa.jpg' }
+        ]
+      },
+      team2: {
+        name: 'Elefantes', score: 7,
+        players: [
+          { name: 'Fede', goals: 1, photo: 'fede.jpg' },
+          { name: 'Prepu', goals: 2, photo: 'prepu.jpg' },
+          { name: 'Lauti', goals: 0, photo: 'lauti.jpg' },
+          { name: 'Aquiles', goals: 0, photo: 'aquiles.jpg' },
+          { name: 'Maxi', goals: 1, photo: 'maxi.jpg' },
+          { name: 'Cuchu', goals: 3, photo: 'cuchu.jpg' },
+          { name: 'Agusan', goals: 0, photo: 'agusan.jpg' }
+        ]
+      }
+    },
+    {
+      date: '14/6',
+      team1: {
+        name: 'Equipo 1', score: 3,
+        players: [
+          { name: 'Facu', goals: 1, photo: 'facu.jpg' },
+          { name: 'Maxi', goals: 0, photo: 'maxi.jpg' },
+          { name: 'Prepu', goals: 0, photo: 'prepu.jpg' },
+          { name: 'Ale', goals: 0, photo: 'ale.jpg' },
+          { name: 'Juli gil', goals: 0, photo: 'juli-gil.jpg' },
+          { name: 'Mati vildosa', goals: 0, photo: 'mati-vildosa.jpg' },
+          { name: 'Pipi', goals: 2, photo: 'pipi.jpg' },
+          { name: 'Nacho', goals: 0, photo: 'nacho.jpg' }
+        ]
+      },
+      team2: {
+        name: 'Equipo 2', score: 4,
+        players: [
+          { name: 'Chris', goals: 0, photo: 'chris.jpg' },
+          { name: 'Aquiles', goals: 0, photo: 'aquiles.jpg' },
+          { name: 'Lauti', goals: 0, photo: 'lauti.jpg' },
+          { name: 'Fede', goals: 1, photo: 'fede.jpg' },
+          { name: 'Mati Vila', goals: 0, photo: 'mati-vila.jpg' },
+          { name: 'Angel', goals: 1, photo: 'angel.jpg' },
+          { name: 'SDF', goals: 2, photo: 'sdf.jpg' }
+        ]
+      }
+    },
+    {
+      date: '6/6',
+      team1: {
+        name: 'Sub 100', score: 5,
+        players: [
+          { name: 'Fran', goals: 1, photo: 'fran.jpg' },
+          { name: 'Mateo', goals: 0, photo: 'mateo.jpg' },
+          { name: 'Mati vila', goals: 1, photo: 'mati-vila.jpg' },
+          { name: 'Aquiles', goals: 0, photo: 'aquiles.jpg' },
+          { name: 'Lauti', goals: 0, photo: 'lauti.jpg' },
+          { name: 'Fede', goals: 0, photo: 'fede.jpg' },
+          { name: 'Cuchu', goals: 1, photo: 'cuchu.jpg' },
+          { name: 'Angel', goals: 2, photo: 'angel.jpg' },
+          { name: 'Jorgito', goals: 0, photo: 'jorgito.jpg' }
+        ]
+      },
+      team2: {
+        name: 'Sub 20', score: 2,
+        players: [
+          { name: 'Tobi', goals: 0, photo: 'image_1ccf02.jpg' },
+          { name: 'Maxi', goals: 0, photo: 'maxi.jpg' },
+          { name: 'Prepu', goals: 1, photo: 'prepu.jpg' },
+          { name: 'Facu', goals: 0, photo: 'facu.jpg' },
+          { name: 'Nacho', goals: 0, photo: 'nacho.jpg' },
+          { name: 'Delirio', goals: 0, photo: 'delirio.jpg' },
+          { name: 'Pola', goals: 0, photo: 'pola.jpg' },
+          { name: 'Manu', goals: 1, photo: 'manu.jpg' },
+          { name: 'SDF', goals: 0, photo: 'sdf.jpg' }
+        ]
+      }
+    },
+    {
+      date: '31/5',
+      team1: {
+        name: 'Sub 100', score: 9,
+        players: [
+          { name: 'Fran', goals: 4, photo: 'fran.jpg' },
+          { name: 'Mateo', goals: 0, photo: 'mateo.jpg' },
+          { name: 'Bordon', goals: 2, photo: 'bordon.jpg' },
+          { name: 'Aquiles', goals: 0, photo: 'aquiles.jpg' },
+          { name: 'Lauti', goals: 1, photo: 'lauti.jpg' },
+          { name: 'Fede', goals: 2, photo: 'fede.jpg' },
+          { name: 'SDF', goals: 0, photo: 'sdf.jpg' }
+        ]
+      },
+      team2: {
+        name: 'Sub 20', score: 8,
+        players: [
+          { name: 'Chris', goals: 0, photo: 'chris.jpg' },
+          { name: 'Maxi', goals: 2, photo: 'maxi.jpg' },
+          { name: 'Prepu', goals: 2, photo: 'prepu.jpg' },
+          { name: 'Facu', goals: 0, photo: 'facu.jpg' },
+          { name: 'Nacho', goals: 0, photo: 'nacho.jpg' },
+          { name: 'Delirio', goals: 3, photo: 'delirio.jpg' },
+          { name: 'Agusan', goals: 1, photo: 'agusan.jpg' }
+        ]
+      }
+    }
+  ];
+
+  // ---------- Navigation ----------
+  const screens = ['menu', 'stats', 'album', 'builder', 'raffle', 'matches'];
+  let currentScreen = 'menu';
+  
+  function showScreen(name){
+    currentScreen = name;
+    screens.forEach(s => {
+      document.getElementById('screen-'+s).classList.toggle('active', s === name);
+    });
+    
+    const topBackBtn = document.getElementById('topBackBtn');
+    topBackBtn.style.display = (name === 'menu') ? 'none' : 'flex';
+
+    const subtitle = document.getElementById('headerSubtitle');
+    if(name === 'menu' || name === 'builder') subtitle.textContent = 'App Oficial';
+    else if(name === 'stats') subtitle.textContent = 'Estadísticas';
+    else if(name === 'album') subtitle.textContent = 'Álbum Oficial';
+    else if(name === 'raffle') subtitle.textContent = 'Sorteo';
+    else if(name === 'matches') subtitle.textContent = 'Partidos';
+    
+    if(name === 'builder'){
+      setTimeout(initCanvas, 50); 
+    }
+  }
+
+  function goBack(){
+    if(currentScreen === 'raffle' && document.getElementById('raffleResult').style.display === 'block'){
+      document.getElementById('raffleResult').style.display = 'none';
+      document.getElementById('raffleSetup').style.display = 'block';
+      return;
+    }
+    showScreen('menu');
+  }
+
+  // ==========================================
+  // MODULE: STATS TABLES
+  // ==========================================
+  let currentStatsTab = 'goals2026';
+
+  function initStats(){
+    showScreen('stats');
+    renderStatsTable(currentStatsTab);
+  }
+
+  document.getElementById('statsTabs').addEventListener('click', (e) => {
+    if(e.target.tagName !== 'BUTTON') return;
+    document.querySelectorAll('#statsTabs button').forEach(b => b.classList.remove('active'));
+    e.target.classList.add('active');
+    currentStatsTab = e.target.dataset.tab;
+    renderStatsTable(currentStatsTab);
+  });
+
+  function renderStatsTable(tab){
+    const table = document.getElementById('statsTable');
+    let html = '';
+
+    if(tab === 'goals2026' || tab === 'goals' || tab === 'assists2026' || tab === 'assists'){
+      const labelMap = {
+        goals2026: 'Goles',
+        goals: 'Goles',
+        assists2026: 'Asist.',
+        assists: 'Asist.'
+      };
+      const rows = [...playersData]
+        .filter(p => p[tab] > 0)
+        .sort((a,b) => b[tab] - a[tab]);
+
+      html += `<thead><tr><th>N°</th><th class="col-player">Jugador</th><th>${labelMap[tab]}</th></tr></thead><tbody>`;
+      rows.forEach((p, idx) => {
+        html += `
+          <tr class="${idx === 0 ? 'top-1' : ''}">
+            <td class="col-pos">${idx + 1}</td>
+            <td class="col-player"><img src="${p.photo}" onerror="this.src='image_1ccf02.jpg'"><span>${p.name}</span></td>
+            <td class="col-main">${p[tab]}</td>
+          </tr>
+        `;
+      });
+      html += `</tbody>`;
+    } else if(tab === 'record2026'){
+      const rows = [...allRealPlayers]
+        .filter(p => (p.wins2026 + p.draws2026 + p.losses2026) > 0)
+        .sort((a,b) => (b.wins2026 - a.wins2026) || (b.draws2026 - a.draws2026) || (a.losses2026 - b.losses2026));
+
+      html += `<thead><tr><th>N°</th><th class="col-player">Jugador</th><th>G</th><th>E</th><th>P</th></tr></thead><tbody>`;
+      rows.forEach((p, idx) => {
+        html += `
+          <tr class="${idx === 0 ? 'top-1' : ''}">
+            <td class="col-pos">${idx + 1}</td>
+            <td class="col-player"><img src="${p.photo}" onerror="this.src='image_1ccf02.jpg'"><span>${p.name}</span></td>
+            <td class="badge-w">${p.wins2026}</td>
+            <td class="badge-d">${p.draws2026}</td>
+            <td class="badge-l">${p.losses2026}</td>
+          </tr>
+        `;
+      });
+      html += `</tbody>`;
+    } else if(tab === 'record'){
+      const rows = [...allRealPlayers]
+        .filter(p => (p.wins + p.draws + p.losses + p.losses11) > 0)
+        .sort((a,b) => (b.wins - a.wins) || (b.draws - a.draws) || (a.losses - b.losses));
+
+      html += `<thead><tr><th>N°</th><th class="col-player">Jugador</th><th>G</th><th>E</th><th>P</th><th>P(11)</th></tr></thead><tbody>`;
+      rows.forEach((p, idx) => {
+        html += `
+          <tr class="${idx === 0 ? 'top-1' : ''}">
+            <td class="col-pos">${idx + 1}</td>
+            <td class="col-player"><img src="${p.photo}" onerror="this.src='image_1ccf02.jpg'"><span>${p.name}</span></td>
+            <td class="badge-w">${p.wins}</td>
+            <td class="badge-d">${p.draws}</td>
+            <td class="badge-l">${p.losses}</td>
+            <td class="badge-l">${p.losses11}</td>
+          </tr>
+        `;
+      });
+      html += `</tbody>`;
+    }
+
+    table.innerHTML = html;
+  }
+
+  // ==========================================
+  // MODULE: STICKER ALBUM (ÁLBUM DE FIGURITAS)
+  // ==========================================
+  function initAlbum(){
+    showScreen('album');
+    document.getElementById('albumSearch').value = '';
+    renderAlbum();
+  }
+
+  function renderAlbum(){
+    const q = (document.getElementById('albumSearch').value || '').toLowerCase().trim();
+    const grid = document.getElementById('albumGrid');
+    const albumPlayers = [...activeRoster]
+      .sort((a,b) => (b.goals + b.assists + b.wins) - (a.goals + a.assists + a.wins));
+
+    const filtered = q ? albumPlayers.filter(p => p.name.toLowerCase().includes(q)) : albumPlayers;
+
+    grid.innerHTML = filtered.map((p, idx) => {
+      const cardNum = String(idx + 1).padStart(2, '0');
+      return `
+        <div class="sticker-card" onclick="this.classList.toggle('flipped')">
+          <div class="sticker-inner">
+            <div class="sticker-front">
+              <div class="sticker-top">
+                <span>LA RESPETO</span>
+                <span class="sticker-num">#${cardNum}</span>
+              </div>
+              <div class="sticker-photo-wrap">
+                <img src="${p.photo}" onerror="this.src='image_1ccf02.jpg'" alt="${p.name}">
+              </div>
+              <div class="sticker-name-plate">
+                <div class="sticker-name">${p.name}</div>
+                <div class="sticker-tap-hint">Tocá para girar ↻</div>
+              </div>
+            </div>
+            <div class="sticker-back">
+              <div class="sticker-back-header">
+                <span>${p.name}</span>
+                <span>#${cardNum}</span>
+              </div>
+              <div class="sticker-stats-grid">
+                <div class="s-stat-box">
+                  <div class="s-stat-val">${p.goals2026}</div>
+                  <div class="s-stat-lbl">Goles 2026</div>
+                </div>
+                <div class="s-stat-box">
+                  <div class="s-stat-val">${p.goals}</div>
+                  <div class="s-stat-lbl">Goles Hist.</div>
+                </div>
+                <div class="s-stat-box">
+                  <div class="s-stat-val">${p.assists2026}</div>
+                  <div class="s-stat-lbl">Asist. 2026</div>
+                </div>
+                <div class="s-stat-box">
+                  <div class="s-stat-val">${p.assists}</div>
+                  <div class="s-stat-lbl">Asist. Hist.</div>
+                </div>
+              </div>
+              <div class="sticker-record-bar">
+                Hist: <b style="color:var(--success);">${p.wins}G</b> · <b>${p.draws}E</b> · <b style="color:var(--danger);">${p.losses}P</b>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  // ==========================================
+  // MODULE: TACTICAL BOARD (LINEUP BUILDER)
+  // ==========================================
+  const pitch1 = document.getElementById('pitch1');
+  const pitch2 = document.getElementById('pitch2');
+  const wrapper = document.getElementById('pitchesWrapper');
+  
+  let activeTokenForModal = null;
+  let currentFormat = 5;
+  let isRivalActive = false;
+  
+  const formationsVertical = {
+    5: [{x:50, y:88}, {x:25, y:65}, {x:75, y:65}, {x:50, y:40}, {x:50, y:15}],
+    7: [{x:50, y:88}, {x:20, y:70}, {x:50, y:70}, {x:80, y:70}, {x:35, y:45}, {x:65, y:45}, {x:50, y:20}],
+    9: [{x:50, y:88}, {x:20, y:72}, {x:50, y:72}, {x:80, y:72}, {x:20, y:48}, {x:50, y:48}, {x:80, y:48}, {x:35, y:22}, {x:65, y:22}],
+    11: [{x:50, y:88}, {x:15, y:70}, {x:38, y:70}, {x:62, y:70}, {x:85, y:70}, {x:15, y:45}, {x:38, y:45}, {x:62, y:45}, {x:85, y:45}, {x:35, y:20}, {x:65, y:20}]
+  };
+
+  function initBuilder(){
+    showScreen('builder');
+    populateModal();
+    buildPitch(currentFormat);
+  }
+
+  document.getElementById('formatSelector').addEventListener('click', (e) => {
+    if(e.target.tagName !== 'BUTTON') return;
+    document.querySelectorAll('#formatSelector button').forEach(b => b.classList.remove('active'));
+    e.target.classList.add('active');
+    currentFormat = Number(e.target.dataset.format);
+    buildPitch(currentFormat);
+  });
+
+  document.getElementById('toggleRivalBtn').addEventListener('click', (e) => {
+    isRivalActive = !isRivalActive;
+    e.target.classList.toggle('active', isRivalActive);
+    e.target.textContent = isRivalActive ? "- Quitar Rival" : "+ Añadir Rival";
+    
+    if(isRivalActive){
+      pitch2.style.display = 'block';
+      wrapper.classList.add('dual');
+    } else {
+      pitch2.style.display = 'none';
+      wrapper.classList.remove('dual');
+    }
+    
+    buildPitch(currentFormat);
+    setTimeout(initCanvas, 10); 
+  });
+
+  function buildPitch(size){
+    pitch1.querySelectorAll('.pitch-token').forEach(t => t.remove());
+    pitch2.querySelectorAll('.pitch-token').forEach(t => t.remove());
+    
+    formationsVertical[size].forEach(pos => createToken(pitch1, pos.x, pos.y, false));
+    if(isRivalActive) formationsVertical[size].forEach(pos => createToken(pitch2, pos.x, pos.y, true));
+  }
+
+  function createToken(targetPitch, x, y, isRival){
+    const token = document.createElement('div');
+    token.className = `pitch-token ${isRival ? 'rival-token' : ''}`;
+    token.style.left = `${x}%`;
+    token.style.top = `${y}%`;
+    
+    if(isRival) token.innerHTML = `<div class="generic-icon">?</div><div class="token-name">Rival</div>`;
+    else token.innerHTML = `<img src="image_1ccf02.jpg" alt="Icon"><div class="token-name">Jugador</div>`;
+    
+    let startX, startY, hasMoved = false;
+    token.addEventListener('touchstart', dragStart, {passive: false});
+    token.addEventListener('mousedown', dragStart);
+
+    function dragStart(e){
+      if(currentTool !== 'move') return; 
+      e.preventDefault();
+      const pt = e.touches ? e.touches[0] : e;
+      startX = pt.clientX; startY = pt.clientY; hasMoved = false;
+      token.style.zIndex = 50;
+      
+      document.addEventListener('touchmove', dragMove, {passive: false});
+      document.addEventListener('mousemove', dragMove);
+      document.addEventListener('touchend', dragEnd);
+      document.addEventListener('mouseup', dragEnd);
+    }
+    
+    function dragMove(e){
+      e.preventDefault();
+      const pt = e.touches ? e.touches[0] : e;
+      if(Math.abs(pt.clientX - startX) > 5 || Math.abs(pt.clientY - startY) > 5) hasMoved = true;
+      if(hasMoved){
+        const rect = targetPitch.getBoundingClientRect();
+        let newX = pt.clientX - rect.left;
+        let newY = pt.clientY - rect.top;
+        newX = Math.max(15, Math.min(newX, rect.width - 15));
+        newY = Math.max(15, Math.min(newY, rect.height - 15));
+        token.style.left = `${newX}px`;
+        token.style.top = `${newY}px`;
+      }
+    }
+    
+    function dragEnd(e){
+      document.removeEventListener('touchmove', dragMove);
+      document.removeEventListener('mousemove', dragMove);
+      document.removeEventListener('touchend', dragEnd);
+      document.removeEventListener('mouseup', dragEnd);
+      token.style.zIndex = 10;
+      
+      if(!hasMoved){
+        activeTokenForModal = token;
+        document.getElementById('playerModal').classList.add('active');
+      }
+    }
+    targetPitch.appendChild(token);
+  }
+
+  // --- Modal Logic ---
+  function populateModal(){
+    const rosterDiv = document.getElementById('modalRoster');
+    rosterDiv.innerHTML = '';
+    
+    const clearEl = document.createElement('div');
+    clearEl.className = 'roster-card';
+    clearEl.innerHTML = `<div class="clear-icon">✕</div><div class="name">Quitar</div>`;
+    clearEl.onclick = () => assignPlayerToToken(null);
+    rosterDiv.appendChild(clearEl);
+    
+    const customEl = document.createElement('div');
+    customEl.className = 'roster-card';
+    customEl.innerHTML = `<div class="clear-icon" style="color:var(--gold); border-color:var(--gold);">+</div><div class="name">Nuevo</div>`;
+    customEl.onclick = () => {
+      let newName = prompt("Ingresá el nombre del jugador invitado:");
+      if(newName) assignPlayerToToken({ name: newName.substring(0, 12), photo: 'image_1ccf02.jpg' });
+    };
+    rosterDiv.appendChild(customEl);
+
+    activeRoster.forEach(p => {
+      const el = document.createElement('div');
+      el.className = 'roster-card';
+      el.innerHTML = `<img src="${p.photo}" onerror="this.src='image_1ccf02.jpg'"><div class="name">${p.name}</div>`;
+      el.onclick = () => assignPlayerToToken(p);
+      rosterDiv.appendChild(el);
+    });
+  }
+
+  function assignPlayerToToken(playerData){
+    if(activeTokenForModal){
+      if(!playerData){
+        if(activeTokenForModal.classList.contains('rival-token')){
+          activeTokenForModal.innerHTML = `<div class="generic-icon">?</div><div class="token-name">Rival</div>`;
+        } else {
+          activeTokenForModal.innerHTML = `<img src="image_1ccf02.jpg" alt="Icon"><div class="token-name">Jugador</div>`;
+        }
+      } else {
+        activeTokenForModal.innerHTML = `<img src="${playerData.photo}" onerror="this.src='image_1ccf02.jpg'" alt="Icon"><div class="token-name">${playerData.name.substring(0,12)}</div>`;
+      }
+    }
+    closeModal();
+  }
+
+  function closeModal(){
+    document.getElementById('playerModal').classList.remove('active');
+    activeTokenForModal = null;
+  }
+
+  // --- Canvas (Drawing) Logic ---
+  const boardArea = document.getElementById('boardArea');
+  const cvs = document.getElementById('tacticCanvas');
+  const ctx = cvs.getContext('2d');
+  let isDrawing = false;
+  let currentTool = 'move'; 
+
+  const btnMove = document.getElementById('toolMove');
+  const btnDraw = document.getElementById('toolDraw');
+  const btnErase = document.getElementById('toolErase');
+  const btnClear = document.getElementById('toolClear');
+
+  function updateTool(tool, btnElement) {
+    currentTool = tool;
+    [btnMove, btnDraw, btnErase].forEach(b => b.classList.remove('active'));
+    btnElement.classList.add('active');
+    cvs.style.pointerEvents = (tool === 'move') ? 'none' : 'auto';
+  }
+
+  btnMove.onclick = () => updateTool('move', btnMove);
+  btnDraw.onclick = () => updateTool('draw', btnDraw);
+  btnErase.onclick = () => updateTool('erase', btnErase);
+  btnClear.onclick = () => { ctx.clearRect(0, 0, cvs.width, cvs.height); }
+
+  function initCanvas() {
+    cvs.width = boardArea.clientWidth;
+    cvs.height = boardArea.clientHeight;
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+  }
+  window.addEventListener('resize', initCanvas);
+
+  function getPos(e) {
+    const rect = cvs.getBoundingClientRect();
+    const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+    const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+    return { x: clientX - rect.left, y: clientY - rect.top };
+  }
+
+  function startDraw(e) {
+    if(currentTool === 'move') return;
+    e.preventDefault();
+    isDrawing = true;
+    const pos = getPos(e);
+    ctx.globalCompositeOperation = currentTool === 'erase' ? 'destination-out' : 'source-over';
+    ctx.strokeStyle = currentTool === 'erase' ? 'rgba(0,0,0,1)' : '#ffc700';
+    ctx.lineWidth = currentTool === 'erase' ? 25 : 4;
+    ctx.beginPath();
+    ctx.moveTo(pos.x, pos.y);
+  }
+
+  function drawMove(e) {
+    if(!isDrawing || currentTool === 'move') return;
+    e.preventDefault();
+    const pos = getPos(e);
+    ctx.lineTo(pos.x, pos.y);
+    ctx.stroke();
+  }
+
+  function endDraw() { isDrawing = false; }
+
+  cvs.addEventListener('mousedown', startDraw);
+  cvs.addEventListener('mousemove', drawMove);
+  window.addEventListener('mouseup', endDraw);
+  cvs.addEventListener('touchstart', startDraw, {passive:false});
+  cvs.addEventListener('touchmove', drawMove, {passive:false});
+  window.addEventListener('touchend', endDraw);
+
+
+  // ==========================================
+  // MODULE: RAFFLE (SORTEO DE EQUIPOS)
+  // ==========================================
+  let raffleSelection = new Set();
+  let raffleInitialized = false;
+
+  function initRaffle(){
+    showScreen('raffle');
+    document.getElementById('raffleResult').style.display = 'none';
+    document.getElementById('raffleSetup').style.display = 'block';
+
+    if(!raffleInitialized){
+      const grid = document.getElementById('raffleGrid');
+      grid.innerHTML = '';
+      activeRoster.forEach(p => addCardToRaffleGrid(p, grid));
+      raffleInitialized = true;
+    }
+  }
+
+  function addCardToRaffleGrid(playerObj, gridElement){
+    const el = document.createElement('div');
+    el.className = 'raffle-card';
+    el.dataset.id = playerObj.id;
+    el.innerHTML = `<img src="${playerObj.photo}" onerror="this.src='image_1ccf02.jpg'"><div class="name">${playerObj.name}</div>`;
+    
+    el.onclick = () => {
+      if(raffleSelection.has(playerObj.id)){
+        raffleSelection.delete(playerObj.id);
+        el.classList.remove('active');
+      } else {
+        raffleSelection.add(playerObj.id);
+        el.classList.add('active');
+      }
+      updateRaffleCount();
+    };
+    gridElement.appendChild(el);
+  }
+
+  function addCustomRafflePlayer(){
+    let customName = prompt("Ingresá el nombre del jugador invitado:");
+    if(!customName) return;
+    
+    customName = customName.substring(0, 12);
+    const customPlayer = {
+      id: 'custom_' + Date.now(), name: customName, photo: 'image_1ccf02.jpg',
+      goals: 0, goals2026: 0, assists: 0, assists2026: 0, wins: 0, draws: 0, losses: 0, losses11: 0, wins2026: 0, draws2026: 0, losses2026: 0
+    };
+    
+    playersData.push(customPlayer);
+    activeRoster.push(customPlayer);
+    populateModal(); 
+
+    const grid = document.getElementById('raffleGrid');
+    addCardToRaffleGrid(customPlayer, grid);
+    
+    const newCard = grid.querySelector(`.raffle-card[data-id="${customPlayer.id}"]`);
+    if(newCard){
+      raffleSelection.add(customPlayer.id);
+      newCard.classList.add('active');
+      updateRaffleCount();
+    }
+  }
+
+  function toggleAllRaffle(selectAll){
+    const cards = document.querySelectorAll('.raffle-card');
+    cards.forEach(card => {
+      const id = card.dataset.id;
+      if(selectAll){
+        raffleSelection.add(id);
+        card.classList.add('active');
+      } else {
+        raffleSelection.delete(id);
+        card.classList.remove('active');
+      }
+    });
+    updateRaffleCount();
+  }
+
+  function updateRaffleCount(){
+    const count = raffleSelection.size;
+    document.getElementById('raffleCount').textContent = `${count} Jugador${count !== 1 ? 'es' : ''}`;
+  }
+
+  function drawTeams(){
+    const selectedIds = Array.from(raffleSelection);
+    if(selectedIds.length < 2) return alert("¡Elegí al menos 2 jugadores para poder armar equipos!");
+
+    let shuffled = [...selectedIds];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+
+    const half = Math.ceil(shuffled.length / 2);
+    const team1Ids = shuffled.slice(0, half);
+    const team2Ids = shuffled.slice(half);
+
+    document.getElementById('team1List').innerHTML = team1Ids.map(id => {
+      const p = playersData.find(pl => pl.id === id);
+      return `<div class="team-player"><img src="${p.photo}" onerror="this.src='image_1ccf02.jpg'"><span>${p.name}</span></div>`;
+    }).join('');
+
+    document.getElementById('team2List').innerHTML = team2Ids.map(id => {
+      const p = playersData.find(pl => pl.id === id);
+      return `<div class="team-player"><img src="${p.photo}" onerror="this.src='image_1ccf02.jpg'"><span>${p.name}</span></div>`;
+    }).join('');
+
+    document.getElementById('raffleSetup').style.display = 'none';
+    document.getElementById('raffleResult').style.display = 'block';
+  }
+
+  // ==========================================
+  // MODULE: MATCH HISTORY
+  // ==========================================
+  function initMatches(){
+    showScreen('matches');
+    const container = document.getElementById('matchesList');
+    container.innerHTML = '';
+
+    matchesData.forEach(match => {
+      let t1Class = 'match-team match-col-left';
+      let t2Class = 'match-team';
+      if(match.team1.score > match.team2.score){ t1Class += ' winner'; t2Class += ' loser'; }
+      else if(match.team1.score < match.team2.score){ t1Class += ' loser'; t2Class += ' winner'; }
+
+      const renderPlayers = (players) => {
+        return players.map(p => {
+          let goalsBadge = p.goals > 0 ? `<div class="goal-badge">⚽ ${p.goals}</div>` : '';
+          return `
+            <div class="match-player">
+              <img src="${p.photo}" onerror="this.src='image_1ccf02.jpg'">
+              <div class="match-player-info">
+                <span class="match-player-name">${p.name}</span>
+                ${goalsBadge}
+              </div>
+            </div>
+          `;
+        }).join('');
+      };
+
+      const matchHTML = `
+        <div class="match-item">
+          <div class="match-header">FECHA: ${match.date}</div>
+          <div class="match-scoreboard">
+            
+            <div class="${t1Class}">
+              <div class="match-team-header">
+                <h3 class="match-team-name">${match.team1.name}</h3>
+                <div class="match-score">${match.team1.score}</div>
+              </div>
+              <div class="match-roster">
+                ${renderPlayers(match.team1.players)}
+              </div>
+            </div>
+
+            <div class="${t2Class}">
+              <div class="match-team-header">
+                <div class="match-score">${match.team2.score}</div>
+                <h3 class="match-team-name">${match.team2.name}</h3>
+              </div>
+              <div class="match-roster">
+                ${renderPlayers(match.team2.players)}
+              </div>
+            </div>
+
+          </div>
+        </div>
+      `;
+      container.innerHTML += matchHTML;
+    });
+  }
+
+  return { showScreen, goBack, initStats, initAlbum, renderAlbum, initBuilder, closeModal, initRaffle, toggleAllRaffle, drawTeams, addCustomRafflePlayer, initMatches };
+
+})();
+</script>
+</body>
+</html>
